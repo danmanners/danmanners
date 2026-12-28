@@ -4,9 +4,9 @@
 
 ## What am I doing?
 
-- 🌉 Designing and building infrastructure and services @ [Cisco](https://cisco.com)
+- 🌉 Principal Platform Engineer & Architect @ [CentralReach](https://www.linkedin.com/company/centralreach) — AWS cloud-native infrastructure, Kubernetes, and CI/CD pipelines end-to-end
 - 🔐 Ensuring security on systems in zero-trust environments
-- 🎬 Scaling GitHub Actions for the Enterprise
+- 🤖 Building AI-friendly and agentic workflows into engineering practices
 - 🎉 Making K8s easier for everyone deploying or managing it
 - 📦 Containerizing **_ALL OF THE THINGS_**
 - [☕ Drinking all of the coffee](https://ceremonycoffee.com/)
